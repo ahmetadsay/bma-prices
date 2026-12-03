@@ -769,5 +769,39 @@
     "url": "https://eva.com.au/products/slideaway-sofa-bed",
     "variant": 41620505100333,
     "size": "3 Seater / Double Bed"
+  },
+  {
+    "key": "ecosa-ergolift",
+    "name": "Ecosa ErgoLift Adjustable Bed",
+    "review": "best-adjustable-beds-australia",
+    "url": "https://www.ecosa.com.au/ergolift-adjustable-bed",
+    "size": "Queen (Standard Model)",
+    "reader": "jsonld",
+    "match": "^ErgoLift Adjustable Bed \\(Queen / Standard Model\\)$"
+  },
+  {
+    "key": "ecosa-ergolift-pro",
+    "name": "Ecosa ErgoLift-Pro Adjustable Bed",
+    "review": "best-adjustable-beds-australia",
+    "url": "https://www.ecosa.com.au/ergolift-adjustable-bed",
+    "size": "Queen (Pro Model)",
+    "reader": "jsonld",
+    "match": "^ErgoLift Adjustable Bed \\(Queen / Pro Model\\)$"
+  },
+  {
+    "key": "onebed-adjustable",
+    "name": "Onebed Adjustable Bed Frame",
+    "review": "best-adjustable-beds-australia",
+    "url": "https://onebed.com.au/products/onebed-adjustable-bed-frame",
+    "variant": 44203769856109,
+    "size": "Queen"
+  },
+  {
+    "key": "mc-craftermotion-2",
+    "name": "Mattress Crafters CrafterMotion 2.0 Adjustable Bed Base",
+    "review": "best-adjustable-beds-australia",
+    "url": "https://mattresscrafters.com.au/products/craftermotion-2-0-adjustable-bed-base",
+    "variant": 44561528520861,
+    "size": "Queen"
   }
 ]
