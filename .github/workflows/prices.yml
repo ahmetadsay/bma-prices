@@ -2,11 +2,20 @@ name: Check prices
 
 on:
   schedule:
-    - cron: "0 19 * * *"       # 05:00 in Sydney, daily — price history needs the resolution
+    # GitHub starts scheduled runs late, by hours on busy days, and least often
+    # on the hour itself, so both runs sit at 23 minutes past.
+    - cron: "23 19 * * *"      # 06:23 in Sydney (05:23 in winter), daily — price history needs the resolution
+    - cron: "23 14 * * *"      # 01:23 in Sydney (00:23 in winter): a sale that ends at midnight is read that night
   workflow_dispatch:            # the "Run workflow" button, for a check on demand
   push:                         # and whenever the bot itself changes
     branches: [main]
     paths: [fetch_prices.py, extract.js, products.json, alerts.py, .github/workflows/prices.yml]
+
+# One run at a time. Two runs at once would both push, and the second push
+# would fail; with two runs a day and GitHub's delays they can meet.
+concurrency:
+  group: prices
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -18,6 +27,8 @@ jobs:
     timeout-minutes: 45        # runs took 17-19 min; 20 cancelled the 24 Nov and 7 Dec runs
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: main             # the newest readings, even after waiting behind another run
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
