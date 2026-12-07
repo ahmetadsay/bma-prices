@@ -212,28 +212,31 @@
     "key": "origin",
     "name": "Origin Hybrid",
     "review": "origin-mattress-review",
-    "url": "https://originmattress.com.au/product/origin-hybrid-mattress/",
+    "url": "https://originmattress.com.au/products/origin-hybrid-mattress",
+    "variant": 47465000173885,
     "size": "Queen",
-    "reader": "wcstore",
-    "variant": 110967
+    "no_was": true,
+    "note": "Shopify from 2026-12-07 (was WooCommerce variation 110967). Selling price only (decided 2026-12-07): Origin's crossed-out figure is labelled 'Similar Brands Avg Price', not Origin's own former price, so it is never shown as 'was'. The same applies to every Origin product."
   },
   {
     "key": "origin-hybrid-plus",
     "name": "Origin Hybrid Plus",
     "review": "",
-    "url": "https://originmattress.com.au/product/origin-hybrid-plus-mattress/",
+    "url": "https://originmattress.com.au/products/origin-hybrid-plus-mattress",
+    "variant": 54079868371310,
     "size": "Queen",
-    "reader": "wcstore",
-    "variant": 88986
+    "no_was": true,
+    "note": "Shopify from 2026-12-07 (was WooCommerce variation 88986). Selling price only, as for the Origin Hybrid."
   },
   {
     "key": "origin-hybrid-pro",
     "name": "Origin Hybrid Pro",
     "review": "",
-    "url": "https://originmattress.com.au/product/origin-hybrid-pro-mattress/",
+    "url": "https://originmattress.com.au/products/origin-hybrid-pro-mattress",
+    "variant": 47326206460221,
     "size": "Queen",
-    "reader": "wcstore",
-    "variant": 109870
+    "no_was": true,
+    "note": "Shopify from 2026-12-07 (was WooCommerce variation 109870). Selling price only, as for the Origin Hybrid."
   },
   {
     "key": "onebed",
@@ -569,13 +572,11 @@
     "key": "origin-protector",
     "name": "Origin Extend Waterproof Mattress Protector",
     "review": "",
-    "url": "https://originmattress.com.au/product/origin-extend-waterproof-mattress-protector/",
-    "variant": 107693,
+    "url": "https://originmattress.com.au/products/origin-extend-waterproof-mattress-protector",
+    "variant": 54130912723310,
     "size": "Queen",
-    "reader": "wcstore",
     "no_was": true,
-    "min": 50,
-    "note": "Queen variation 107693, SKU OM-BD-AU106-Q. WooCommerce regular_price ($242) is labelled on the page 'Similar Brands Avg Price', not Origin's own former price, so no_was keeps it off the site. Selling price $209 on 2026-10-22 (checked locally with the patched page_price()). 'min': 50 keeps a discount below $200 from failing the run; it needs the floor patch (README item 2)."
+    "note": "Shopify from 2026-12-07 (Queen variant 54130912723310; it was WooCommerce variation 107693, SKU OM-BD-AU106-Q). The compare-at price is labelled on the page 'Similar Brands Avg Price', not Origin's own former price, so no_was keeps it off the site. The Shopify path has no $200 floor, so the old 'min': 50 is gone."
   },
   {
     "key": "pab-miracle",

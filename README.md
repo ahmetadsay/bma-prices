@@ -12,7 +12,8 @@ loads, so their product data alone shows the list price, not the price you pay.
   instead (`jsonld`, `woocommerce`, `wcstore`, `nextjs` or `ergoflex`) plus the `match`,
   `sku` or `variant` that picks out its Queen price; see `page_price()` in `fetch_prices.py`.
   `no_was: true` records the selling price only and never the store's own
-  "was" price.
+  "was" price, for Shopify products and readers alike (Emma; Origin, whose
+  crossed-out figure is "Similar Brands Avg Price").
 - `extract.js` — how the price is read off the page.
 
 ## Member prices

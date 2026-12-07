@@ -18,8 +18,9 @@ a "Member Price" that anyone gets by giving an email address. When a member
 price is below every other price on the page, it becomes `sale` and the entry
 carries "member": true, so the site can say "member price, free sign-up".
 
-Stores that are not on Shopify (Emma, Ecosa, Origin, Sleeping Duck, Ergoflex,
-added 2026-10-05) carry a "reader" in products.json instead of a variant id.
+Stores that are not on Shopify (Emma, Ecosa, Sleeping Duck, Ergoflex, added
+2026-10-05; Origin until it moved to Shopify on 2026-12-07) carry a "reader"
+in products.json instead of a variant id.
 Their Queen price comes straight from data the page itself ships — JSON-LD,
 WooCommerce's variation list, Next.js page data or Ergoflex's basket data —
 see page_price(). No browser is needed for them; method is "page".
@@ -340,6 +341,14 @@ def main():
         if member and rrp * 0.5 <= member < (entry["sale"] or rrp):
             entry["sale"] = round(member)
             entry["member"] = True
+
+        if p.get("no_was"):
+            # As in page_price(): the store's crossed-out figure is not its own
+            # former price (Origin's Shopify compare-at price is labelled
+            # "Similar Brands Avg Price"), so only what a shopper pays is kept,
+            # as rrp, with no sale.
+            entry["rrp"], entry["sale"] = entry["sale"] or entry["rrp"], None
+            entry.pop("member", None)
 
         brands[key] = entry
         shown = f"${entry['sale']:,} (list ${entry['rrp']:,})" if entry["sale"] else f"${entry['rrp']:,}"
