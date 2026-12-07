@@ -15,7 +15,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-24.04     # pinned: Playwright 1.47 predates Ubuntu 26
-    timeout-minutes: 20
+    timeout-minutes: 45        # runs took 17-19 min; 20 cancelled the 24 Nov and 7 Dec runs
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
