@@ -266,17 +266,28 @@ def main():
                 resp = page.goto(url, wait_until="domcontentloaded", timeout=45000)
                 page.wait_for_timeout(4000)   # the stores' discount scripts run after load
                 result = page.evaluate(extract, {"rrp": rrp, "floor": floor, "server": server_price})
+                status = resp.status if resp else "?"
+                refused = None
                 if not result.get("form") and not result.get("seen"):
+                    refused = result.get("blocked") or (f"HTTP {status}" if status == 403 else None)
+                if refused:
+                    # Turned away, not a slow page: Sleep Republic's bot filter
+                    # (Blockify, from 19 Nov 2026) and Protect-A-Bed's HTTP 403
+                    # for three of its pages. A reload 30 s later got the same
+                    # answer in every run from 19 Nov to 7 Dec, so the list
+                    # price is used straight away.
+                    print(f"  {key}: turned away by the store ({refused}), list price only")
+                elif not result.get("form") and not result.get("seen"):
                     # An empty page: no cart form, no amount at all. Sleep
                     # Collective's stores serve one for a product opened right
                     # after another from the same store (run log, 6 Nov 2026),
                     # so wait and load it once more.
-                    print(f"  {key}: empty page (HTTP {resp.status if resp else '?'}), loading again in 30 s")
+                    print(f"  {key}: empty page (HTTP {status}), loading again in 30 s")
                     page.wait_for_timeout(30000)
                     resp = page.goto(url, wait_until="domcontentloaded", timeout=45000)
                     page.wait_for_timeout(4000)
                     result = page.evaluate(extract, {"rrp": rrp, "floor": floor, "server": server_price})
-                if (not result.get("price") or result["price"] >= rrp) and not result.get("member"):
+                if (not result.get("price") or result["price"] >= rrp) and not result.get("member") and not refused:
                     # No discount yet. The discount apps sometimes finish late,
                     # and a missed discount would publish the list price, so
                     # look once more before believing it.
@@ -295,7 +306,7 @@ def main():
                         shelf = server_price
                     member = result.get("member")
                     method = "browser" if shelf else "server"
-                    if not shelf and not member:
+                    if not shelf and not member and not refused:
                         # The page gave no usable amount: log what it did show,
                         # so a changed page can be diagnosed from the run log.
                         print(f"  {key}: no price read; form {result.get('form')}, amounts {result.get('seen')}")

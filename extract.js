@@ -84,5 +84,13 @@
 
   const serverShown = !!server && seen.some((x) => !x.struck && Math.abs(x.value - server) < 0.005);
 
-  return { price: live.length ? live[0].value : null, member, country, serverShown, seen: seen.slice(0, 8), form: !!form };
+  // A store's bot filter that replaced the page, read from the filter's own
+  // verdict. Sleep Republic added Blockify (a fraud filter, "block unknown
+  // bots") by 19 Nov 2026: it empties the page of any browser that reports
+  // itself as automated (navigator.webdriver), which this one does.
+  const blocked = window.__ipblocker && window.__ipblocker.isBlock
+    ? "Blockify" + (window.__blockifySpamBot ? ": " + window.__blockifySpamBot : "")
+    : null;
+
+  return { price: live.length ? live[0].value : null, member, country, serverShown, seen: seen.slice(0, 8), form: !!form, blocked };
 }
