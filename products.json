@@ -613,10 +613,12 @@
   {
     "key": "newentor",
     "name": "Newentor Hybrid Mattress",
-    "review": "",
+    "review": "newentor-mattress-review",
     "url": "https://newentor.com.au/products/mh2-7-zone-hybrid-mattress",
     "variant": 41991720173762,
-    "size": "Queen"
+    "size": "Queen",
+    "no_was": true,
+    "note": "Selling price only from 2026-12-09, as Origin and Emma: Newentor's crossed-out figure ($1,400 for the Queen) has stood beside the same $699 on every reading since 2026-11-03, so it is a reference price, not a sale. Shown as 'was' it would make the sale strip and the deals tracker claim a 50% discount every day."
   },
   {
     "key": "ecosa-cooling-quilt",
