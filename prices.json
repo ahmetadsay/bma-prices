@@ -1,7 +1,7 @@
 {
   "_readme": "Written by fetch_prices.py every few days. Do not hand-edit. `sale` is the price a shopper saw on the rendered product page, present only when it was below the list price `rrp`. `member`: true means `sale` is a member price, open to anyone who signs up with an email address.",
   "_checked": "2026-12-16",
-  "_generated_at": "2026-12-16T14:31:14Z",
+  "_generated_at": "2026-12-16T22:33:56Z",
   "brands": {
     "sleep-republic": {
       "name": "Sleep Republic",
@@ -786,7 +786,7 @@
       "source": "https://www.beddingco.com.au/products/australian-wool-quilt-all-seasons-or-winter-doona-bundle",
       "rrp": 409,
       "sale": 245,
-      "method": "browser",
+      "method": "server",
       "read": "2026-12-16"
     },
     "bc-down-quilt": {
@@ -796,7 +796,7 @@
       "source": "https://www.beddingco.com.au/products/german-made-hungarian-goose-down-quilt",
       "rrp": 995,
       "sale": 597,
-      "method": "browser",
+      "method": "server",
       "read": "2026-12-16"
     },
     "ecosa-silk-quilt": {
@@ -827,8 +827,8 @@
       "review": "best-quilts-doonas-australia",
       "source": "https://onebed.com.au/products/onebed-quilt",
       "rrp": 358,
-      "sale": 200,
-      "method": "browser",
+      "sale": 275,
+      "method": "server",
       "read": "2026-12-16"
     },
     "sr-sofa-bed": {
@@ -922,7 +922,7 @@
       "source": "https://eva.com.au/products/slideaway-sofa-bed",
       "rrp": 2550,
       "sale": 2350,
-      "method": "browser",
+      "method": "server",
       "read": "2026-12-16"
     },
     "ecosa-ergolift": {
@@ -954,7 +954,7 @@
       "source": "https://onebed.com.au/products/onebed-adjustable-bed-frame",
       "rrp": 2350,
       "sale": 1645,
-      "method": "browser",
+      "method": "server",
       "read": "2026-12-16"
     },
     "mc-craftermotion-2": {
@@ -974,7 +974,7 @@
       "source": "https://peacelily.com.au/products/shredded-latex-pillow",
       "rrp": 119,
       "sale": null,
-      "method": "browser",
+      "method": "carried",
       "read": "2026-12-16"
     }
   }
