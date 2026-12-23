@@ -260,7 +260,11 @@ def main():
         # Lowest shelf price believed: half the list price, or just under the
         # store's own price when the store itself sells for less than half.
         floor = min(rrp * 0.5, server_price * 0.98)
-        if page:
+        # "store_price": true skips the page. OneBed's quilt and protector pages
+        # list every size and version side by side, so the first amount shown can
+        # belong to another one: until 23 Dec 2026 the quilt pair was read as
+        # $200, the price of the single quilt, while the store charged $275.
+        if page and not p.get("store_price"):
             try:
                 url = f"{p['url']}?variant={p['variant']}"
                 resp = page.goto(url, wait_until="domcontentloaded", timeout=45000)

@@ -14,6 +14,8 @@ loads, so their product data alone shows the list price, not the price you pay.
   `no_was: true` records the selling price only and never the store's own
   "was" price, for Shopify products and readers alike (Emma; Origin, whose
   crossed-out figure is "Similar Brands Avg Price").
+  `store_price: true` skips the page and takes the store's own price for that
+  variant (OneBed's quilt and protector, whose pages list every size at once).
 - `extract.js` — how the price is read off the page.
 
 ## Member prices

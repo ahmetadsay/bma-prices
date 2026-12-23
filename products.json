@@ -542,6 +542,7 @@
     "review": "",
     "url": "https://onebed.com.au/products/onebed-mattress-protector",
     "variant": 43872860635245,
+    "store_price": true,
     "size": "Queen",
     "note": "Out of stock in every size on 2026-10-22. The .js has price 12600 under compare_at 18000. The page does not use this key while it is out of stock (card and table say 'Out of stock'); restore the shortcode on the card and the table row only when OneBed sells it again."
   },
@@ -692,6 +693,7 @@
     "review": "best-quilts-doonas-australia",
     "url": "https://onebed.com.au/products/onebed-quilt",
     "variant": 43955505594477,
+    "store_price": true,
     "size": "Queen"
   },
   {
