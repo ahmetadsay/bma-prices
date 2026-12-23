@@ -39,6 +39,7 @@ import html as htmllib
 import json
 import pathlib
 import re
+import statistics as st
 import sys
 import time
 import urllib.request
@@ -196,6 +197,48 @@ def twice(read, p):
     except Exception:  # noqa: BLE001
         time.sleep(RETRY_PAUSE)
         return read(p)
+
+
+# One set of mattresses, the same every week, so the figure moves with prices and
+# not with the line-up: every scored mattress on file since October 2026.
+TYPICAL_KEYS = ("ecosa", "emma", "ergoflex", "koala", "luxara", "onebed", "origin", "peace-lily", "sleep-firm",
+                "sleep-republic", "sleep-republic-es", "sleep-republic-luxe", "sleeping-duck", "yinahla")
+TYPICAL_FROM = dt.date(2026, 10, 12)  # the first Monday with a week of readings for all of them
+TYPICAL_CARRY = 7                     # a day without a reading uses the last one, up to this many days old
+TYPICAL_MIN = 12                      # fewer mattresses than this: no figure
+
+
+def typical_price(series, today):
+    """Median Queen price over TYPICAL_KEYS, today and per week (Monday to Sunday), to the nearest $10."""
+    def ten(x):
+        return int(x / 10 + 0.5) * 10
+
+    def price(key, day):
+        dates = [d for d in series.get(key, {}) if 0 <= (day - dt.date.fromisoformat(d)).days <= TYPICAL_CARRY]
+        if not dates:
+            return None
+        rrp, sale = series[key][max(dates)][:2]
+        return sale or rrp
+
+    now = sorted(p for p in (price(k, today) for k in TYPICAL_KEYS) if p)
+    if len(now) < TYPICAL_MIN:
+        return None
+    q1, median, q3 = st.quantiles(now, n=4, method="inclusive")
+
+    weeks, monday = [], TYPICAL_FROM
+    while monday <= today:
+        days = [monday + dt.timedelta(i) for i in range(7) if monday + dt.timedelta(i) <= today]
+        means = []
+        for key in TYPICAL_KEYS:
+            seen = [p for p in (price(key, d) for d in days) if p]
+            if seen:
+                means.append(st.mean(seen))
+        if len(means) >= TYPICAL_MIN:
+            weeks.append([monday.isoformat(), ten(st.median(means))])
+        monday += dt.timedelta(7)
+
+    return {"read": today.isoformat(), "n": len(now), "today": ten(median), "low": ten(now[0]), "high": ten(now[-1]),
+            "from": ten(q1), "to": ten(q3), "weeks": weeks}
 
 
 def main():
@@ -373,17 +416,6 @@ def main():
         browser.close()
         pw.stop()
 
-    OUT.write_text(json.dumps({
-        "_readme": "Written by fetch_prices.py every few days. Do not hand-edit. "
-                   "`sale` is the price a shopper saw on the rendered product page, "
-                   "present only when it was below the list price `rrp`. "
-                   "`member`: true means `sale` is a member price, open to anyone "
-                   "who signs up with an email address.",
-        "_checked": today.isoformat(),
-        "_generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "brands": brands,
-    }, indent=2) + "\n")
-
     # One point per product per reading date. A carried entry is an older
     # reading already on file, so it adds nothing; a later run on the same day
     # replaces the earlier one, which is how a misread gets corrected.
@@ -399,6 +431,18 @@ def main():
                           "(from 2026-10-12). sale is null when no discount was showing.")
     history["brands"] = {k: dict(sorted(v.items())) for k, v in sorted(series.items())}
     HISTORY.write_text(json.dumps(history, indent=1) + "\n")
+
+    OUT.write_text(json.dumps({
+        "_readme": "Written by fetch_prices.py every few days. Do not hand-edit. "
+                   "`sale` is the price a shopper saw on the rendered product page, "
+                   "present only when it was below the list price `rrp`. "
+                   "`member`: true means `sale` is a member price, open to anyone "
+                   "who signs up with an email address.",
+        "_checked": today.isoformat(),
+        "_generated_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "typical": typical_price(history["brands"], today),
+        "brands": brands,
+    }, indent=2) + "\n")
 
     print(f"\n{len(brands)} written, {len(failures)} failed")
     for f in failures:
