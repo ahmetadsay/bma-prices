@@ -1,7 +1,7 @@
 {
   "_readme": "Written by fetch_prices.py every few days. Do not hand-edit. `sale` is the price a shopper saw on the rendered product page, present only when it was below the list price `rrp`. `member`: true means `sale` is a member price, open to anyone who signs up with an email address.",
   "_checked": "2026-12-23",
-  "_generated_at": "2026-12-23T00:27:06Z",
+  "_generated_at": "2026-12-23T17:16:44Z",
   "brands": {
     "sleep-republic": {
       "name": "Sleep Republic",
@@ -659,8 +659,8 @@
       "review": "",
       "source": "https://onebed.com.au/products/onebed-mattress-protector",
       "rrp": 180,
-      "sale": 120,
-      "method": "browser",
+      "sale": 126,
+      "method": "server",
       "read": "2026-12-23"
     },
     "ecosa-protector": {
@@ -819,8 +819,8 @@
       "review": "best-quilts-doonas-australia",
       "source": "https://onebed.com.au/products/onebed-quilt",
       "rrp": 358,
-      "sale": 200,
-      "method": "browser",
+      "sale": 275,
+      "method": "server",
       "read": "2026-12-23"
     },
     "sr-sofa-bed": {
@@ -910,7 +910,7 @@
       "source": "https://eva.com.au/products/slideaway-sofa-bed",
       "rrp": 2550,
       "sale": 2350,
-      "method": "browser",
+      "method": "server",
       "read": "2026-12-23"
     },
     "ecosa-ergolift": {
