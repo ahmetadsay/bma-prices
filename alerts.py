@@ -38,14 +38,17 @@ SITE = "https://bestmattressaustralia.com.au"
 # Mattresses only, keyed to the MailerLite interest group of their brand.
 GROUPS = {
     "sleep-republic": "Sleep Republic", "sleep-republic-luxe": "Sleep Republic",
-    "sleep-republic-es": "Sleep Republic", "yinahla": "Yinahla",
+    "sleep-republic-es": "Sleep Republic",
+    "yinahla": "Yinahla", "yinahla-classic-comfort": "Yinahla",
     "sleep-firm": "Sleep Firm", "sleep-firm-ultra": "Sleep Firm", "sleep-firm-luxe": "Sleep Firm",
-    "luxara": "Luxara", "luxara-classic": "Luxara", "peace-lily": "Peace Lily",
+    "luxara": "Luxara", "luxara-classic": "Luxara",
+    "peace-lily": "Peace Lily", "peace-lily-latex": "Peace Lily",
     "koala": "Koala", "koala-plus": "Koala", "koala-luxe": "Koala",
     "emma": "Emma", "emma-luxe": "Emma",
     "ecosa": "Ecosa", "ecosa-truefirm": "Ecosa", "ecosa-pure": "Ecosa",
     "origin": "Origin", "origin-hybrid-plus": "Origin", "origin-hybrid-pro": "Origin",
     "onebed": "OneBed", "sleeping-duck": "Sleeping Duck", "ergoflex": "Ergoflex",
+    "newentor": "Newentor",
 }
 
 
