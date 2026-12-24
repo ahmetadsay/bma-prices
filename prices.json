@@ -1,12 +1,12 @@
 {
   "_readme": "Written by fetch_prices.py every few days. Do not hand-edit. `sale` is the price a shopper saw on the rendered product page, present only when it was below the list price `rrp`. `member`: true means `sale` is a member price, open to anyone who signs up with an email address.",
-  "_checked": "2026-12-23",
-  "_generated_at": "2026-12-23T23:56:38Z",
+  "_checked": "2026-12-24",
+  "_generated_at": "2026-12-24T20:10:37Z",
   "typical": {
-    "read": "2026-12-23",
+    "read": "2026-12-24",
     "n": 14,
     "today": 1180,
-    "low": 650,
+    "low": 720,
     "high": 5220,
     "from": 890,
     "to": 1740,
@@ -66,7 +66,7 @@
       "rrp": 1660,
       "sale": 1245,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sleep-republic-es": {
       "name": "Sleep Republic ES",
@@ -76,7 +76,7 @@
       "rrp": 1260,
       "sale": 945,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sleep-republic-luxe": {
       "name": "Sleep Republic LUXE",
@@ -86,7 +86,7 @@
       "rrp": 2360,
       "sale": 1770,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sleep-firm": {
       "name": "Sleep Firm",
@@ -116,7 +116,7 @@
       "rrp": 2660,
       "sale": 1995,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "yinahla": {
       "name": "Yinahla Premier Luxe",
@@ -125,7 +125,7 @@
       "source": "https://yinahla.com.au/products/yinahla-premier-luxe-mattress",
       "rrp": 6960,
       "sale": 5220,
-      "method": "browser",
+      "method": "carried",
       "read": "2026-12-23"
     },
     "yinahla-premier-firm": {
@@ -135,7 +135,7 @@
       "source": "https://yinahla.com.au/products/yinahla-premier-firm-mattress",
       "rrp": 6460,
       "sale": 4845,
-      "method": "browser",
+      "method": "carried",
       "read": "2026-12-23"
     },
     "yinahla-classic-comfort": {
@@ -145,7 +145,7 @@
       "source": "https://yinahla.com.au/products/yinahla-classic-comfort-mattress",
       "rrp": 4360,
       "sale": 3270,
-      "method": "browser",
+      "method": "carried",
       "read": "2026-12-23"
     },
     "yinahla-visco-flex": {
@@ -155,7 +155,7 @@
       "source": "https://yinahla.com.au/products/yinahla-visco-flex-mattress",
       "rrp": 4660,
       "sale": 3495,
-      "method": "browser",
+      "method": "carried",
       "read": "2026-12-23"
     },
     "yinahla-natural-latex": {
@@ -166,7 +166,7 @@
       "rrp": 4860,
       "sale": 3645,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "yinahla-copper-gel": {
       "name": "Yinahla Copper Gel",
@@ -176,7 +176,7 @@
       "rrp": 5360,
       "sale": 4020,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "yinahla-posture-cloud-gel": {
       "name": "Yinahla Posture Cloud Gel",
@@ -186,7 +186,7 @@
       "rrp": 5860,
       "sale": 4395,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "luxara": {
       "name": "Luxara Platinum",
@@ -195,8 +195,8 @@
       "source": "https://luxara.com.au/products/luxara-platinum-mattress",
       "rrp": 2990,
       "sale": 2490,
-      "method": "browser",
-      "read": "2026-12-23"
+      "method": "server",
+      "read": "2026-12-24"
     },
     "luxara-classic": {
       "name": "Luxara Classic",
@@ -205,8 +205,8 @@
       "source": "https://luxara.com.au/products/luxara-classic-mattress",
       "rrp": 2490,
       "sale": 1890,
-      "method": "browser",
-      "read": "2026-12-23"
+      "method": "server",
+      "read": "2026-12-24"
     },
     "peace-lily": {
       "name": "Peace Lily Hybrid",
@@ -215,7 +215,7 @@
       "source": "https://peacelily.com.au/products/hybrid-mattress",
       "rrp": 1199,
       "sale": null,
-      "method": "browser",
+      "method": "carried",
       "read": "2026-12-23"
     },
     "peace-lily-latex": {
@@ -225,7 +225,7 @@
       "source": "https://peacelily.com.au/products/latex-mattress",
       "rrp": 1699,
       "sale": null,
-      "method": "browser",
+      "method": "carried",
       "read": "2026-12-23"
     },
     "koala": {
@@ -235,8 +235,8 @@
       "source": "https://au.koala.com/products/koala-mattress",
       "rrp": 1249,
       "sale": 874,
-      "method": "browser",
-      "read": "2026-12-23"
+      "method": "server",
+      "read": "2026-12-24"
     },
     "koala-plus": {
       "name": "Koala Plus",
@@ -245,8 +245,8 @@
       "source": "https://au.koala.com/products/koala-plus-mattress",
       "rrp": 1650,
       "sale": 1155,
-      "method": "browser",
-      "read": "2026-12-23"
+      "method": "server",
+      "read": "2026-12-24"
     },
     "koala-luxe": {
       "name": "Koala Luxe",
@@ -256,7 +256,7 @@
       "rrp": 2390,
       "sale": 1673,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "emma": {
       "name": "Emma Comfort",
@@ -266,7 +266,7 @@
       "rrp": 719,
       "sale": null,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "emma-luxe": {
       "name": "Emma Luxe",
@@ -276,7 +276,7 @@
       "rrp": 959,
       "sale": null,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa": {
       "name": "Ecosa Mattress",
@@ -286,7 +286,7 @@
       "rrp": 1240,
       "sale": 930,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-truefirm": {
       "name": "Ecosa TrueFirm",
@@ -296,7 +296,7 @@
       "rrp": 1170,
       "sale": 819,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-pure": {
       "name": "Ecosa Pure",
@@ -306,17 +306,17 @@
       "rrp": 1740,
       "sale": 1218,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "origin": {
       "name": "Origin Hybrid",
       "size": "Queen",
       "review": "origin-mattress-review",
       "source": "https://originmattress.com.au/products/origin-hybrid-mattress",
-      "rrp": 652,
+      "rrp": 749,
       "sale": null,
-      "method": "browser",
-      "read": "2026-12-23"
+      "method": "server",
+      "read": "2026-12-24"
     },
     "origin-hybrid-plus": {
       "name": "Origin Hybrid Plus",
@@ -326,7 +326,7 @@
       "rrp": 857,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "origin-hybrid-pro": {
       "name": "Origin Hybrid Pro",
@@ -336,7 +336,7 @@
       "rrp": 1284,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "onebed": {
       "name": "OneBed Original",
@@ -346,7 +346,7 @@
       "rrp": 1564,
       "sale": 785,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sleeping-duck": {
       "name": "Sleeping Duck",
@@ -356,7 +356,7 @@
       "rrp": 1649,
       "sale": null,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ergoflex": {
       "name": "Ergoflex Memory Foam",
@@ -366,7 +366,7 @@
       "rrp": 1800,
       "sale": null,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sr-deluxe-frame": {
       "name": "Sleep Republic Deluxe Bed Frame & Bedhead",
@@ -376,7 +376,7 @@
       "rrp": 1720,
       "sale": 1290,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sf-deluxe-frame": {
       "name": "Sleep Firm Deluxe Bed Frame",
@@ -386,7 +386,7 @@
       "rrp": 1648,
       "sale": 1236,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sr-deluxe-base": {
       "name": "Sleep Republic Deluxe Bed Base",
@@ -396,7 +396,7 @@
       "rrp": 660,
       "sale": 495,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-timber-frame": {
       "name": "Bedding Co Timber Bed Frame",
@@ -406,7 +406,7 @@
       "rrp": 1739,
       "sale": 1043,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-velvet-base": {
       "name": "Bedding Co Velvet Luxe Bed Base",
@@ -415,8 +415,8 @@
       "source": "https://www.beddingco.com.au/products/velvet-luxe-bed-base-charcoal",
       "rrp": 579,
       "sale": 347,
-      "method": "browser",
-      "read": "2026-12-23"
+      "method": "server",
+      "read": "2026-12-24"
     },
     "pl-adjustable": {
       "name": "Peace Lily Adjustable Bed",
@@ -426,7 +426,7 @@
       "rrp": 1499,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sr-bamboo-sheets": {
       "name": "Sleep Republic Bamboo Bed Sheets",
@@ -436,7 +436,7 @@
       "rrp": 260,
       "sale": 195,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-bamboo-sheets": {
       "name": "Bedding Co Organic Bamboo Sheet Set",
@@ -446,7 +446,7 @@
       "rrp": 295,
       "sale": 177,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-egyptian-sheets": {
       "name": "Bedding Co 1200TC Egyptian Cotton Sheet Set",
@@ -456,7 +456,7 @@
       "rrp": 429,
       "sale": 257,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pl-sheets": {
       "name": "Peace Lily Organic Egyptian Cotton Sheet Set",
@@ -466,7 +466,7 @@
       "rrp": 329,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-linen-sheets": {
       "name": "Bedding Co French Flax Linen Sheet Set",
@@ -476,7 +476,7 @@
       "rrp": 555,
       "sale": 333,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-silk-sheets": {
       "name": "Bedding Co Mulberry Silk Sheet Set 22 Momme",
@@ -486,7 +486,7 @@
       "rrp": 1669,
       "sale": 1001,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pl-topper": {
       "name": "Peace Lily Mattress Topper (Luxury Plush)",
@@ -496,7 +496,7 @@
       "rrp": 569,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pl-topper-firm": {
       "name": "Peace Lily Mattress Topper (Firm)",
@@ -506,7 +506,7 @@
       "rrp": 639,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-latex-topper": {
       "name": "Bedding Co Organic Latex Topper",
@@ -516,7 +516,7 @@
       "rrp": 755,
       "sale": 453,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-wool-topper": {
       "name": "Bedding Co New Zealand Wool Topper",
@@ -526,7 +526,7 @@
       "rrp": 365,
       "sale": 219,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-memory-topper": {
       "name": "Bedding Co Cooling Air Memory Foam Topper",
@@ -536,7 +536,7 @@
       "rrp": 499,
       "sale": 299,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-down-topper": {
       "name": "Bedding Co Hungarian Goose Down & Feather Topper",
@@ -546,7 +546,7 @@
       "rrp": 589,
       "sale": 353,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-alpaca-topper": {
       "name": "Bedding Co Organic Alpaca Topper",
@@ -556,7 +556,7 @@
       "rrp": 659,
       "sale": 395,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sr-kids": {
       "name": "Sleep Republic Kids Mattress",
@@ -566,7 +566,7 @@
       "rrp": 820,
       "sale": 615,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "luxara-kids": {
       "name": "Luxara Kids Flip Mattress",
@@ -576,7 +576,7 @@
       "rrp": 1390,
       "sale": 890,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pl-cot": {
       "name": "Peace Lily Cot Mattress",
@@ -586,7 +586,7 @@
       "rrp": 699,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ek-mattress": {
       "name": "Eco Kids Mattress",
@@ -605,7 +605,7 @@
       "source": "https://www.ecokids.net.au/products/eco-kids-pillow-top-mattress",
       "rrp": 1080,
       "sale": 980,
-      "method": "browser",
+      "method": "carried",
       "read": "2026-12-23"
     },
     "ek-nature-luxe": {
@@ -616,7 +616,7 @@
       "rrp": 1580,
       "sale": 1480,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ek-bunk": {
       "name": "Eco Kids Bunk Mattress",
@@ -626,7 +626,7 @@
       "rrp": 740,
       "sale": 640,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ek-cot": {
       "name": "Eco Kids Latex Luxe Cot Mattress",
@@ -636,7 +636,7 @@
       "rrp": 780,
       "sale": 680,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sr-protector": {
       "name": "Sleep Republic Tencel Mattress Protector",
@@ -646,7 +646,7 @@
       "rrp": 229,
       "sale": 172,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "lx-protector": {
       "name": "Luxara Waterproof Mattress Protector",
@@ -656,7 +656,7 @@
       "rrp": 99,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pl-protector": {
       "name": "Peace Lily Mattress Protector",
@@ -666,7 +666,7 @@
       "rrp": 309,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-bamboo-protector": {
       "name": "Bedding Co Bamboo Waterproof Mattress Protector",
@@ -676,7 +676,7 @@
       "rrp": 119,
       "sale": 71,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-cotton-protector": {
       "name": "Bedding Co Cotton Waterproof Mattress Protector",
@@ -686,7 +686,7 @@
       "rrp": 105,
       "sale": 63,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "koala-protector": {
       "name": "Koala Great Barrier Mattress Protector",
@@ -696,7 +696,7 @@
       "rrp": 185,
       "sale": 157,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "koala-protector-deep": {
       "name": "Koala Deep Fit Great Barrier Mattress Protector",
@@ -706,7 +706,7 @@
       "rrp": 195,
       "sale": 166,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "onebed-protector": {
       "name": "Onebed Mattress Protector",
@@ -716,7 +716,7 @@
       "rrp": 180,
       "sale": 126,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-protector": {
       "name": "Ecosa Waterproof Mattress Protector",
@@ -726,7 +726,7 @@
       "rrp": 200,
       "sale": 130,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "emma-protector": {
       "name": "Emma Mattress Protector",
@@ -736,7 +736,7 @@
       "rrp": 219,
       "sale": null,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "origin-protector": {
       "name": "Origin Extend Waterproof Mattress Protector",
@@ -746,7 +746,7 @@
       "rrp": 209,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pab-miracle": {
       "name": "Protect-A-Bed The Miracle! Mattress Protector",
@@ -756,7 +756,7 @@
       "rrp": 130,
       "sale": null,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pab-allerzip": {
       "name": "Protect-A-Bed Allerzip Fully Encased Waterproof Mattress Protector",
@@ -766,7 +766,7 @@
       "rrp": 220,
       "sale": null,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pab-arctic-chill": {
       "name": "Protect-A-Bed Arctic Chill Polartex Jacquard Fitted Waterproof Mattress Protector",
@@ -776,7 +776,7 @@
       "rrp": 330,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pab-signature": {
       "name": "Protect-A-Bed Signature Tencel Jacquard Fitted Waterproof Mattress Protector",
@@ -786,7 +786,7 @@
       "rrp": 230,
       "sale": null,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "newentor": {
       "name": "Newentor Hybrid Mattress",
@@ -796,7 +796,7 @@
       "rrp": 650,
       "sale": null,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-cooling-quilt": {
       "name": "Ecosa Cooling Quilt",
@@ -806,7 +806,7 @@
       "rrp": 260,
       "sale": 169,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sd-duvet": {
       "name": "Sleeping Duck TENCEL Duvet (Summer 300GSM)",
@@ -816,7 +816,7 @@
       "rrp": 299,
       "sale": null,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-wool-quilt": {
       "name": "Ecosa Australian Wool Quilt (Winter 500GSM)",
@@ -826,7 +826,7 @@
       "rrp": 270,
       "sale": 176,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-wool-quilt": {
       "name": "Bedding Co 100% Australian Wool Quilt (All Seasons)",
@@ -836,7 +836,7 @@
       "rrp": 409,
       "sale": 245,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "bc-down-quilt": {
       "name": "Bedding Co German Made Hungarian Goose Down Quilt (All Seasons)",
@@ -846,7 +846,7 @@
       "rrp": 995,
       "sale": 597,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-silk-quilt": {
       "name": "Ecosa Luxe Silk Quilt (Mid-season 550GSM)",
@@ -856,7 +856,7 @@
       "rrp": 535,
       "sale": 348,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-temprite-quilt": {
       "name": "Ecosa TempRite Quilt",
@@ -866,7 +866,7 @@
       "rrp": 160,
       "sale": 104,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "onebed-duvet": {
       "name": "Onebed Duvet All Season (150 + 250 GSM)",
@@ -876,7 +876,7 @@
       "rrp": 358,
       "sale": 275,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "sr-sofa-bed": {
       "name": "Sleep Republic Sofa Bed",
@@ -886,7 +886,7 @@
       "rrp": 2380,
       "sale": 1785,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-sydney-sofa-bed": {
       "name": "Ecosa Sydney Sofa Bed",
@@ -896,7 +896,7 @@
       "rrp": 2240,
       "sale": 1568,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-nimble-sofa-bed": {
       "name": "Ecosa Nimble Sofa Bed",
@@ -906,7 +906,7 @@
       "rrp": 1490,
       "sale": 1118,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-versa-sofa-bed": {
       "name": "Ecosa Versa Modular Sofa Bed",
@@ -916,7 +916,7 @@
       "rrp": 1040,
       "sale": 728,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-bower-sofa-bed": {
       "name": "Ecosa Bower Sofa Bed",
@@ -926,7 +926,7 @@
       "rrp": 2740,
       "sale": 1918,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "castlery-hamilton-sofa-bed": {
       "name": "Castlery Hamilton 3 Seater Sofa Bed",
@@ -936,7 +936,7 @@
       "rrp": 2599,
       "sale": null,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "castlery-agnes-sofa-bed": {
       "name": "Castlery Agnes 3 Seater Sofa Bed",
@@ -946,7 +946,7 @@
       "rrp": 2599,
       "sale": null,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ll-loft-mini-sofa-bed": {
       "name": "Lounge Lovers Loft Mini 3 Seat Sofa Bed",
@@ -966,7 +966,7 @@
       "rrp": 2550,
       "sale": 2350,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-ergolift": {
       "name": "Ecosa ErgoLift Adjustable Bed",
@@ -976,7 +976,7 @@
       "rrp": 1240,
       "sale": 868,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "ecosa-ergolift-pro": {
       "name": "Ecosa ErgoLift-Pro Adjustable Bed",
@@ -986,7 +986,7 @@
       "rrp": 1990,
       "sale": 1393,
       "method": "page",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "onebed-adjustable": {
       "name": "Onebed Adjustable Bed Frame",
@@ -996,7 +996,7 @@
       "rrp": 2350,
       "sale": 1645,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "mc-craftermotion-2": {
       "name": "Mattress Crafters CrafterMotion 2.0 Adjustable Bed Base",
@@ -1006,7 +1006,7 @@
       "rrp": 2895,
       "sale": 1899,
       "method": "server",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     },
     "pl-latex-pillow": {
       "name": "Peace Lily Shredded Latex Pillow",
@@ -1016,7 +1016,7 @@
       "rrp": 119,
       "sale": null,
       "method": "browser",
-      "read": "2026-12-23"
+      "read": "2026-12-24"
     }
   }
 }
