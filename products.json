@@ -824,5 +824,50 @@
     "url": "https://peacelily.com.au/products/shredded-latex-pillow",
     "variant": 41544107196596,
     "size": "Standard"
+  },
+  {
+    "key": "pl-timber-frame",
+    "name": "Peace Lily Timber Bed Frame",
+    "review": "best-bed-base-australia",
+    "url": "https://peacelily.com.au/products/timber-bed-frame",
+    "variant": 44341347385524,
+    "size": "Queen, no headboard"
+  },
+  {
+    "key": "origin-timber-frame",
+    "name": "Origin Timber Wooden Bed Frame",
+    "review": "best-bed-base-australia",
+    "url": "https://originmattress.com.au/products/origin-timber-wooden-bed-frame",
+    "variant": 47465264021821,
+    "size": "Queen",
+    "no_was": true
+  },
+  {
+    "key": "ecosa-rise",
+    "name": "Ecosa Rise Bed Frame",
+    "review": "best-bed-base-australia",
+    "url": "https://www.ecosa.com.au/rise-bedframe",
+    "size": "Queen",
+    "reader": "jsonld",
+    "match": "^Rise Bed Frame \\(Ash / Queen\\)$"
+  },
+  {
+    "key": "ecosa-sierra-storage",
+    "name": "Ecosa Sierra Storage Bed Frame",
+    "review": "best-bed-base-australia",
+    "url": "https://www.ecosa.com.au/sierra-storage-bed-frame",
+    "size": "Queen",
+    "reader": "jsonld",
+    "match": "^Sierra Storage Bed Frame \\(Queen / Oyster Shell\\)$"
+  },
+  {
+    "key": "emma-metal-bed",
+    "name": "Emma Metal Bed",
+    "review": "best-bed-base-australia",
+    "url": "https://www.emma-sleep.com.au/emma-metal-bed/",
+    "size": "Queen",
+    "reader": "jsonld",
+    "match": "^Emma Queen Metal Bed$",
+    "no_was": true
   }
 ]
