@@ -767,6 +767,24 @@
     "match": "^Agnes 3 Seater Sofa Bed$"
   },
   {
+    "key": "ecosa-tokyo-armchair-sofa-bed",
+    "name": "Ecosa Tokyo Armchair Sofa Bed",
+    "review": "best-sofa-beds-australia",
+    "url": "https://www.ecosa.com.au/tokyo-armchair",
+    "size": "1.5 Seater (Long Single)",
+    "reader": "jsonld",
+    "match": "^Tokyo Armchair Sofa Bed \\(Sandy Beige / 1\\.5 Seater \\(Long Single\\)\\)$"
+  },
+  {
+    "key": "castlery-haven-sofa-bed",
+    "name": "Castlery Haven 3 Seater Sofa Bed",
+    "review": "best-sofa-beds-australia",
+    "url": "https://www.castlery.com/au/products/haven-3-seater-sofa-bed",
+    "size": "3 Seater (Queen)",
+    "reader": "jsonld",
+    "match": "^Haven 3 Seater Sofa Bed$"
+  },
+  {
     "key": "ll-loft-mini-sofa-bed",
     "name": "Lounge Lovers Loft Mini 3 Seat Sofa Bed",
     "review": "best-sofa-beds-australia",
