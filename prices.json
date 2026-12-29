@@ -1,7 +1,7 @@
 {
   "_readme": "Written by fetch_prices.py every few days. Do not hand-edit. `sale` is the price a shopper saw on the rendered product page, present only when it was below the list price `rrp`. `member`: true means `sale` is a member price, open to anyone who signs up with an email address.",
   "_checked": "2026-12-29",
-  "_generated_at": "2026-12-29T02:44:16Z",
+  "_generated_at": "2026-12-29T12:52:59Z",
   "typical": {
     "read": "2026-12-29",
     "n": 14,
@@ -958,6 +958,26 @@
       "review": "best-sofa-beds-australia",
       "source": "https://www.castlery.com/au/products/agnes-3-seater-sofa-bed",
       "rrp": 2599,
+      "sale": null,
+      "method": "page",
+      "read": "2026-12-29"
+    },
+    "ecosa-tokyo-armchair-sofa-bed": {
+      "name": "Ecosa Tokyo Armchair Sofa Bed",
+      "size": "1.5 Seater (Long Single)",
+      "review": "best-sofa-beds-australia",
+      "source": "https://www.ecosa.com.au/tokyo-armchair",
+      "rrp": 1870,
+      "sale": 1309,
+      "method": "page",
+      "read": "2026-12-29"
+    },
+    "castlery-haven-sofa-bed": {
+      "name": "Castlery Haven 3 Seater Sofa Bed",
+      "size": "3 Seater (Queen)",
+      "review": "best-sofa-beds-australia",
+      "source": "https://www.castlery.com/au/products/haven-3-seater-sofa-bed",
+      "rrp": 2399,
       "sale": null,
       "method": "page",
       "read": "2026-12-29"
