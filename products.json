@@ -785,15 +785,6 @@
     "match": "^Haven 3 Seater Sofa Bed$"
   },
   {
-    "key": "ll-loft-mini-sofa-bed",
-    "name": "Lounge Lovers Loft Mini 3 Seat Sofa Bed",
-    "review": "best-sofa-beds-australia",
-    "url": "https://www.loungelovers.com.au/products/loft-mini-3-seat-sofa-bed-florence-natural",
-    "size": "3 Seat",
-    "reader": "jsonld",
-    "match": "^Loft Mini 3 Seat Sofa Bed"
-  },
-  {
     "key": "eva-slideaway-sofa-bed",
     "name": "Eva Slideaway Sofa Bed",
     "review": "best-sofa-beds-australia",
